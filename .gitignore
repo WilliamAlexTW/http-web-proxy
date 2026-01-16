@@ -1,0 +1,8 @@
+htproxy
+*.o
+*.exe
+*.out
+*.txt
+
+/.vscode
+/collab.txt
