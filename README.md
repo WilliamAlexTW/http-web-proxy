@@ -8,18 +8,14 @@ Key features include:
 - Cache Expiration: Handling response expiration based on max-age directives.
 
 ## Setup
-
 - Install WSL (Windows Subsystem for Linux).
 - Use the following to test. [-c] is optional.
 
 Run the first line in a terminal, and the second line in another terminal.
-
 - $ wsl ./htproxy -p 8080 [-c]
-
 - $ wsl curl -x localhost:8080 http://www.washington.edu
+- The first terminal should now be displaying some information about the request.
 
 Connect with unimelb vpn using global protect
-
 - $ wsl curl -X POST http://unimelb-comp30023-2025.cloud.edu.au/seed -H "Content-Type: text/plain" --data "30023"
-
 - $ wsl curl -x localhost:8080 http://unimelb-comp30023-2025.cloud.edu.au/gen/10000
