@@ -16,6 +16,8 @@ Run the first line in a terminal, and the second line in another terminal.
 - $ wsl curl -x localhost:8080 http://www.washington.edu
 - The first terminal should now be displaying some information about the request.
 
-Connect with unimelb vpn using global protect
-- $ wsl curl -X POST http://unimelb-comp30023-2025.cloud.edu.au/seed -H "Content-Type: text/plain" --data "30023"
-- $ wsl curl -x localhost:8080 http://unimelb-comp30023-2025.cloud.edu.au/gen/10000
+Additional (Informational) Commands
+- The following commands demonstrate connecting through the VPN using GlobalProtect. These are for reference only and are not expected to work in your testing environment:
+  - Connect with unimelb vpn using global protect
+  - $ wsl curl -X POST http://unimelb-comp30023-2025.cloud.edu.au/seed -H "Content-Type: text/plain" --data "30023"
+  - $ wsl curl -x localhost:8080 http://unimelb-comp30023-2025.cloud.edu.au/gen/10000
